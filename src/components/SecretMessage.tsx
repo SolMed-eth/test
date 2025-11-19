@@ -64,9 +64,14 @@ export const SecretMessage = () => {
         {/* Signature at bottom right */}
         <div className="mt-12 pt-8 border-t border-primary/20 text-right">
           <p className="text-sm text-muted-foreground mb-3 font-medium tracking-wide">NOV. 19, 2025</p>
-          <p className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-romantic-purple via-romantic-rose to-warm-gold bg-clip-text text-transparent drop-shadow-2xl animate-glow tracking-wider">
-            Mohammed to Fatima
-          </p>
+          <div className="space-y-1">
+            <p className="text-2xl md:text-3xl font-bold text-foreground/80">
+              Mohammed to
+            </p>
+            <p className="text-4xl md:text-5xl font-black bg-gradient-to-r from-romantic-rose via-romantic-pink to-warm-gold bg-clip-text text-transparent drop-shadow-2xl animate-glow tracking-wide">
+              Fatima
+            </p>
+          </div>
         </div>
       </div>
     </div>
