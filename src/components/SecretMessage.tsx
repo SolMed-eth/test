@@ -1,0 +1,73 @@
+import { useEffect, useState } from "react";
+
+export const SecretMessage = () => {
+  const [sparkles, setSparkles] = useState<{ id: number; x: number; y: number; delay: number }[]>([]);
+
+  useEffect(() => {
+    // Generate sparkles around the message
+    const newSparkles = Array.from({ length: 20 }, (_, i) => ({
+      id: i,
+      x: Math.random() * 100,
+      y: Math.random() * 100,
+      delay: Math.random() * 2,
+    }));
+    setSparkles(newSparkles);
+  }, []);
+
+  return (
+    <div className="relative max-w-2xl mx-auto px-6 animate-fade-in-up">
+      {/* Sparkles */}
+      <div className="absolute inset-0 pointer-events-none">
+        {sparkles.map((sparkle) => (
+          <div
+            key={sparkle.id}
+            className="absolute text-warm-gold"
+            style={{
+              left: `${sparkle.x}%`,
+              top: `${sparkle.y}%`,
+              animationDelay: `${sparkle.delay}s`,
+            }}
+          >
+            <span className="animate-sparkle text-xl">✨</span>
+          </div>
+        ))}
+      </div>
+
+      {/* Message */}
+      <div className="relative bg-card/80 backdrop-blur-sm rounded-2xl p-8 shadow-2xl border border-primary/20">
+        <div className="space-y-4 text-foreground font-serif leading-relaxed">
+          <p className="text-lg">
+            <strong>Hello Fatima.</strong><br />
+            It's your birthday.<br />
+            And while I don't really care about birthdays in general… when it comes to the very few people I actually love in this world, I see it as a chance to express it.<br />
+            And today, it's your turn.
+          </p>
+          
+          <p className="text-lg">
+            I want you to know that I love you.<br />
+            You're a special person to me.
+          </p>
+          
+          <p className="text-lg">
+            If we went back in time, I'd still choose you.<br />
+            I've talked to many people, but nothing ever felt like you.<br />
+            Only if you could see yourself the way I see you.
+          </p>
+          
+          <p className="text-lg">
+            Yeah… that was a quick message. Today was a bit busy.<br />
+            But if you're reading this, it means I still managed to make this little website for you, my love.<br />
+            I hope you like it.
+          </p>
+          
+          <div className="pt-6 text-right">
+            <p className="text-sm text-muted-foreground">NOV. 19, 2025</p>
+            <p className="text-lg mt-2 font-semibold bg-gradient-to-r from-romantic-purple to-warm-gold bg-clip-text text-transparent">
+              — Mohammed to Fatima
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
