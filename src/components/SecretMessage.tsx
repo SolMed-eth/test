@@ -59,13 +59,14 @@ export const SecretMessage = () => {
             But if you're reading this, it means I still managed to make this little website for you, my love.<br />
             I hope you like it.
           </p>
-          
-          <div className="pt-6 text-right">
-            <p className="text-sm text-muted-foreground">NOV. 19, 2025</p>
-            <p className="text-lg mt-2 font-semibold bg-gradient-to-r from-romantic-purple to-warm-gold bg-clip-text text-transparent">
-              — Mohammed to Fatima
-            </p>
-          </div>
+        </div>
+        
+        {/* Signature at bottom right */}
+        <div className="absolute bottom-6 right-6 text-right">
+          <p className="text-xs text-muted-foreground mb-1">NOV. 19, 2025</p>
+          <p className="text-xl font-bold bg-gradient-to-r from-romantic-purple to-warm-gold bg-clip-text text-transparent drop-shadow-md">
+            Mohammed to Fatima
+          </p>
         </div>
       </div>
     </div>
