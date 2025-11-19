@@ -15,7 +15,7 @@ export const SecretMessage = () => {
   }, []);
 
   return (
-    <div className="relative max-w-2xl mx-auto px-6 animate-fade-in-up">
+    <div className="relative max-w-2xl mx-auto px-4 sm:px-6 animate-fade-in-up">
       {/* Sparkles */}
       <div className="absolute inset-0 pointer-events-none">
         {sparkles.map((sparkle) => (
@@ -34,7 +34,7 @@ export const SecretMessage = () => {
       </div>
 
       {/* Message */}
-      <div className="relative bg-card/80 backdrop-blur-sm rounded-2xl p-8 shadow-2xl border border-primary/20">
+      <div className="relative bg-card/90 backdrop-blur-md rounded-2xl p-6 sm:p-8 shadow-2xl border-2 border-primary/30 hover:border-primary/50 transition-all duration-500">
         <div className="space-y-4 text-foreground font-serif leading-relaxed">
           <p className="text-lg">
             <strong>Hello Fatima.</strong><br />
@@ -62,9 +62,9 @@ export const SecretMessage = () => {
         </div>
         
         {/* Signature at bottom right */}
-        <div className="absolute bottom-6 right-8 text-right">
-          <p className="text-sm text-muted-foreground mb-2 font-medium">NOV. 19, 2025</p>
-          <p className="text-2xl font-bold bg-gradient-to-r from-romantic-purple to-warm-gold bg-clip-text text-transparent drop-shadow-lg">
+        <div className="mt-12 pt-8 border-t border-primary/20 text-right">
+          <p className="text-sm text-muted-foreground mb-3 font-medium tracking-wide">NOV. 19, 2025</p>
+          <p className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-romantic-purple via-romantic-rose to-warm-gold bg-clip-text text-transparent drop-shadow-2xl animate-glow tracking-wider">
             Mohammed to Fatima
           </p>
         </div>

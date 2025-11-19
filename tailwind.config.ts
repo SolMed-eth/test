@@ -108,6 +108,16 @@ export default {
           "0%, 100%": { boxShadow: "0 0 20px rgba(255, 182, 193, 0.3)" },
           "50%": { boxShadow: "0 0 40px rgba(255, 182, 193, 0.6)" },
         },
+        "fall": {
+          "0%": {
+            transform: "translateY(-10vh) rotate(0deg)",
+            opacity: "1",
+          },
+          "100%": {
+            transform: "translateY(110vh) rotate(360deg)",
+            opacity: "0.3",
+          },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
@@ -120,6 +130,7 @@ export default {
         "blink": "blink 4s ease-in-out infinite",
         "tail-wag": "tail-wag 3s ease-in-out infinite",
         "glow": "glow 2s ease-in-out infinite",
+        "fall": "fall 10s linear infinite",
       },
     },
   },
